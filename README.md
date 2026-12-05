@@ -15,7 +15,7 @@ The game is built twice from the same source:
 | `dist/LunarFrontier-IIe-Enhanced.dsk` | Enhanced Apple IIe (needs an 80-column card) | 65C02 | 80 columns, MouseText |
 
 Both are self-booting 140K 5.25" images (DOS 3.3 sector order). They don't
-need DOS or ProDOS. The player's manual is in [MANUAL.md](MANUAL.md).
+need DOS or ProDOS. The player's manual is in MANUAL.md.
 
 ## Playing
 
