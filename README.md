@@ -107,3 +107,4 @@ python3 tools/a2emu.py dist/LunarFrontier-IIe-Enhanced.dsk --cpu 65C02 --cols 80
 ## Limitations
 
 - There's no save game, because no DOS is loaded.
+- The disks have been tested in the bundled emulator, not on real hardware.
