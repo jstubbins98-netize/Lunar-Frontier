@@ -1,0 +1,21 @@
+# Boot, watch the intro, start a game and exercise every menu.
+<DUMP intro: logo>
+<EXPECT SNACKS ADMINISTRATION>
+<SPC><DUMP intro: memo>
+<EXPECT FIELD OF ONE (1) APPLICANT>
+<SPC><DUMP intro: launch>
+<SPC><DUMP intro: transit>
+<SPC><DUMP intro: landing>
+<EXPECT THE TURKEY HAS LANDED>
+<SPC><DUMP intro: briefing>
+<SPC><DUMP game start>
+<EXPECT CREW  6/6>
+?<DUMP help 1><SPC><DUMP help 2><SPC>
+R<DUMP research>1<ESC>
+S<DUMP supply>1<ESC>
+B<DUMP build menu at lander><ESC>
+KK
+B<DUMP build menu>S<DUMP built solar>
+EEE<DUMP after 3 turns>
+V<RIGHT><RIGHT><DUMP rover><ESC>
+C<DUMP centered>
